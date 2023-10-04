@@ -12,9 +12,9 @@
 
 --------------国外搜索引擎----------------
 
-[谷歌搜索-google](https://www.googlesites.cf/proxy/https://www.google.com/?gws_rd=ssl)
+[谷歌搜索-google](https://news.worldsites.online/proxy/https://www.google.com/?gws_rd=ssl)
 
-[必应-搜索引擎(国际版)](https://www.googlesites.cf/proxy/https://www.bing.com/)
+[必应-搜索引擎(国际版)](https://news.worldsites.online/proxy/https://www.bing.com/)
 
 --------------国内搜索引擎----------------
 
